@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:14:42+00:00",
+  "updated_at": "2026-12-19T22:28:48+00:00",
   "failed_exchanges": [
     {
       "exchange": "binance",
@@ -14,20 +14,57 @@
   ],
   "assets": [
     {
+      "asset": "JUP",
+      "market": "JUP-PERP",
+      "rates": [
+        {
+          "exchange": "phoenix",
+          "venue": "solana",
+          "rate_hourly": -3.9473034982977256e-05,
+          "apr": -0.34578378645088076
+        },
+        {
+          "exchange": "okx",
+          "venue": "cex",
+          "rate_hourly": -1.41369198164e-05,
+          "apr": -0.12383941759166399
+        },
+        {
+          "exchange": "pacifica",
+          "venue": "solana",
+          "rate_hourly": 1.25e-05,
+          "apr": 0.1095
+        }
+      ],
+      "best_spread": {
+        "long": {
+          "exchange": "okx",
+          "venue": "cex",
+          "apr": -0.12383941759166399
+        },
+        "short": {
+          "exchange": "pacifica",
+          "venue": "solana",
+          "apr": 0.1095
+        },
+        "spread_apr": 0.233339417591664
+      }
+    },
+    {
       "asset": "ETH",
       "market": "ETH-PERP",
       "rates": [
         {
-          "exchange": "okx",
-          "venue": "cex",
-          "rate_hourly": 4.8425106027375e-06,
-          "apr": 0.0424203928799805
-        },
-        {
           "exchange": "phoenix",
           "venue": "solana",
-          "rate_hourly": 1.2300919331865855e-05,
-          "apr": 0.10775605334714489
+          "rate_hourly": 1.9220912352639675e-06,
+          "apr": 0.016837519220912357
+        },
+        {
+          "exchange": "okx",
+          "venue": "cex",
+          "rate_hourly": 2.08810948145e-06,
+          "apr": 0.018291839057502
         },
         {
           "exchange": "pacifica",
@@ -46,14 +83,14 @@
         "long": {
           "exchange": "okx",
           "venue": "cex",
-          "apr": 0.0424203928799805
+          "apr": 0.018291839057502
         },
         "short": {
           "exchange": "velocity",
           "venue": "solana",
           "apr": 0.1189608
         },
-        "spread_apr": 0.0765404071200195
+        "spread_apr": 0.100668960942498
       }
     },
     {
@@ -63,8 +100,14 @@
         {
           "exchange": "okx",
           "venue": "cex",
-          "rate_hourly": 8.855736750225e-06,
-          "apr": 0.077576253931971
+          "rate_hourly": 6.1122779611125e-06,
+          "apr": 0.053543554939345504
+        },
+        {
+          "exchange": "phoenix",
+          "venue": "solana",
+          "rate_hourly": 1.2499999999999999e-05,
+          "apr": 0.10949999999999999
         },
         {
           "exchange": "pacifica",
@@ -73,30 +116,24 @@
           "apr": 0.1095
         },
         {
-          "exchange": "phoenix",
-          "venue": "solana",
-          "rate_hourly": 1.2592576782703348e-05,
-          "apr": 0.11031097261648133
-        },
-        {
           "exchange": "velocity",
           "venue": "solana",
-          "rate_hourly": 1.555e-05,
-          "apr": 0.13621799999999998
+          "rate_hourly": 1.5510000000000002e-05,
+          "apr": 0.13586760000000003
         }
       ],
       "best_spread": {
         "long": {
           "exchange": "okx",
           "venue": "cex",
-          "apr": 0.077576253931971
+          "apr": 0.053543554939345504
         },
         "short": {
           "exchange": "velocity",
           "venue": "solana",
-          "apr": 0.13621799999999998
+          "apr": 0.13586760000000003
         },
-        "spread_apr": 0.05864174606802898
+        "spread_apr": 0.08232404506065452
       }
     },
     {
@@ -106,8 +143,14 @@
         {
           "exchange": "okx",
           "venue": "cex",
-          "rate_hourly": 8.1677900253125e-06,
-          "apr": 0.0715498406217375
+          "rate_hourly": 5.674045461825e-06,
+          "apr": 0.049704638245587
+        },
+        {
+          "exchange": "phoenix",
+          "venue": "solana",
+          "rate_hourly": 1.1581733951025811e-05,
+          "apr": 0.1014559894109861
         },
         {
           "exchange": "pacifica",
@@ -118,65 +161,22 @@
         {
           "exchange": "velocity",
           "venue": "solana",
-          "rate_hourly": 1.289e-05,
-          "apr": 0.1129164
-        },
-        {
-          "exchange": "phoenix",
-          "venue": "solana",
-          "rate_hourly": 1.3389121338912134e-05,
-          "apr": 0.1172887029288703
+          "rate_hourly": 1.294e-05,
+          "apr": 0.1133544
         }
       ],
       "best_spread": {
         "long": {
           "exchange": "okx",
           "venue": "cex",
-          "apr": 0.0715498406217375
+          "apr": 0.049704638245587
         },
         "short": {
-          "exchange": "phoenix",
+          "exchange": "velocity",
           "venue": "solana",
-          "apr": 0.1172887029288703
+          "apr": 0.1133544
         },
-        "spread_apr": 0.0457388623071328
-      }
-    },
-    {
-      "asset": "JUP",
-      "market": "JUP-PERP",
-      "rates": [
-        {
-          "exchange": "pacifica",
-          "venue": "solana",
-          "rate_hourly": 1.25e-05,
-          "apr": 0.1095
-        },
-        {
-          "exchange": "okx",
-          "venue": "cex",
-          "rate_hourly": 1.25e-05,
-          "apr": 0.1095
-        },
-        {
-          "exchange": "phoenix",
-          "venue": "solana",
-          "rate_hourly": 1.5102698348771647e-05,
-          "apr": 0.13229963753523963
-        }
-      ],
-      "best_spread": {
-        "long": {
-          "exchange": "okx",
-          "venue": "cex",
-          "apr": 0.1095
-        },
-        "short": {
-          "exchange": "phoenix",
-          "venue": "solana",
-          "apr": 0.13229963753523963
-        },
-        "spread_apr": 0.022799637535239628
+        "spread_apr": 0.063649761754413
       }
     },
     {
@@ -186,14 +186,8 @@
         {
           "exchange": "velocity",
           "venue": "solana",
-          "rate_hourly": 1.152e-05,
-          "apr": 0.1009152
-        },
-        {
-          "exchange": "phoenix",
-          "venue": "solana",
-          "rate_hourly": 1.2469383210866177e-05,
-          "apr": 0.10923179692718771
+          "rate_hourly": 1.119e-05,
+          "apr": 0.0980244
         },
         {
           "exchange": "pacifica",
@@ -206,20 +200,26 @@
           "venue": "cex",
           "rate_hourly": 1.25e-05,
           "apr": 0.1095
+        },
+        {
+          "exchange": "phoenix",
+          "venue": "solana",
+          "rate_hourly": 1.2522752093192574e-05,
+          "apr": 0.10969930833636694
         }
       ],
       "best_spread": {
         "long": {
           "exchange": "velocity",
           "venue": "solana",
-          "apr": 0.1009152
+          "apr": 0.0980244
         },
         "short": {
           "exchange": "okx",
           "venue": "cex",
           "apr": 0.1095
         },
-        "spread_apr": 0.008584800000000004
+        "spread_apr": 0.011475600000000002
       }
     },
     {
@@ -227,12 +227,6 @@
       "market": "HYPE-PERP",
       "rates": [
         {
-          "exchange": "phoenix",
-          "venue": "solana",
-          "rate_hourly": 1.2121763110444414e-05,
-          "apr": 0.10618664484749307
-        },
-        {
           "exchange": "velocity",
           "venue": "solana",
           "rate_hourly": 1.25e-05,
@@ -249,20 +243,26 @@
           "venue": "cex",
           "rate_hourly": 1.25e-05,
           "apr": 0.1095
+        },
+        {
+          "exchange": "phoenix",
+          "venue": "solana",
+          "rate_hourly": 1.350661824293904e-05,
+          "apr": 0.118317975808146
         }
       ],
       "best_spread": {
         "long": {
-          "exchange": "phoenix",
-          "venue": "solana",
-          "apr": 0.10618664484749307
-        },
-        "short": {
           "exchange": "okx",
           "venue": "cex",
           "apr": 0.1095
         },
-        "spread_apr": 0.0033133551525069277
+        "short": {
+          "exchange": "phoenix",
+          "venue": "solana",
+          "apr": 0.118317975808146
+        },
+        "spread_apr": 0.008817975808146
       }
     }
   ]
